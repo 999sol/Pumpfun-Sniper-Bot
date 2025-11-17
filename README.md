@@ -25,7 +25,7 @@ The bot can monitor market conditions in real-time, such as pool burn, mint reno
 
 ## 🚀 Quick Start
 
-1. git clone `https://github.com/plzbugmenot/Pumpfun_Sniper_Bot.git`
+1. git clone `https://github.com/999sol/Pumpfun_Sniper_Bot.git`
 2. `cd Pumpfun_Sniper_Bot`
 3. Install the dependencies: `npm i`
 4. Fill in `.env` (if you have no RPC, Quicknode/Helius is pretty good & free)
@@ -45,28 +45,27 @@ The bot can monitor market conditions in real-time, such as pool burn, mint reno
 
 | Solana DeFi Tools | GitHub Repository |
 |----------|--------------|
-| 🚀 Pump.fun Trading Bot | [Solana Pumpfun Sniper Bot](https://github.com/plzbugmenot/Pumpfun_Sniper_Bot) |
-| 📊 DEX Trading Platform | [Solana Pumpfun Sniper Platform](https://github.com/plzbugmenot/Solana_Pumpfun_Website_Portfolio) |
-| 💹 Raydium Trading Bot | [Solana Raydium Sniper Bot](https://github.com/plzbugmenot/Solana_Raydium_Sniper_Bot) |
-| 📈 Volume Analysis Tool | [Solana Raydium Volume Bot](https://github.com/plzbugmenot/Solana_Raydium_Volume_Bot) |
-| 💸 Token Transfer Tool | [Solana SPL token Transfer](https://github.com/plzbugmenot/Solana_Spl_Token_Transfer) |
-| 📝 Smart Contract | [Solana Presale Smart Contract](https://github.com/plzbugmenot/Solana_Presale_Smart_Contract) |
-| 👛 Wallet Management | [Solana Wallet Manager](https://github.com/plzbugmenot/Solana_Wallet_Manager_Script) |
-| 🤖 Telegram Trading Bot | [Solana Trading Telegram Bot](https://github.com/plzbugmenot/Solana_Trading_TG_Bot) |
-| 👀 Wallet Tracker Bot | [Solana Wallet Track Telegram Bot](https://github.com/plzbugmenot/Solana_Wallet_Track_TG_Bot) |
-| 📱 Telegram Bot Starter | [Telegram Bot Initialization with Node.js](https://github.com/plzbugmenot/TG-bot-init) |
-| ⏰ Alert System Bot | [Telegram Alarm Bot](https://github.com/plzbugmenot/TG-signal-bot) |
-| 💰 Earn App | [Tap to Earn Telegram Mini app](https://github.com/plzbugmenot/Erne-Legacy-TG-App-Frontend) |
-| 🔄 Cross-Platform Bot | [Discord to Telegram Message Forward Bot](https://github.com/plzbugmenot/D2T_CA_bot_Node) |
-| 🐍 Discord Python Bot | [Discord Bot Initialization with Python](https://github.com/plzbugmenot/Discord-Bot-init-Python) |
+| 🚀 Pump.fun Trading Bot | [Solana Pumpfun Sniper Bot](https://github.com/999sol/Pumpfun_Sniper_Bot) |
+| 📊 DEX Trading Platform | [Solana Pumpfun Sniper Platform](https://github.com/999sol/Solana_Pumpfun_Website_Portfolio) |
+| 💹 Raydium Trading Bot | [Solana Raydium Sniper Bot](https://github.com/999sol/Solana_Raydium_Sniper_Bot) |
+| 📈 Volume Analysis Tool | [Solana Raydium Volume Bot](https://github.com/999sol/Solana_Raydium_Volume_Bot) |
+| 💸 Token Transfer Tool | [Solana SPL token Transfer](https://github.com/999sol/Solana_Spl_Token_Transfer) |
+| 📝 Smart Contract | [Solana Presale Smart Contract](https://github.com/999sol/Solana_Presale_Smart_Contract) |
+| 👛 Wallet Management | [Solana Wallet Manager](https://github.com/999sol/Solana_Wallet_Manager_Script) |
+| 🤖 Telegram Trading Bot | [Solana Trading Telegram Bot](https://github.com/999sol/Solana_Trading_TG_Bot) |
+| 👀 Wallet Tracker Bot | [Solana Wallet Track Telegram Bot](https://github.com/999sol/Solana_Wallet_Track_TG_Bot) |
+| 📱 Telegram Bot Starter | [Telegram Bot Initialization with Node.js](https://github.com/999sol/TG-bot-init) |
+| ⏰ Alert System Bot | [Telegram Alarm Bot](https://github.com/999sol/TG-signal-bot) |
+| 💰 Earn App | [Tap to Earn Telegram Mini app](https://github.com/999sol/Erne-Legacy-TG-App-Frontend) |
+| 🔄 Cross-Platform Bot | [Discord to Telegram Message Forward Bot](https://github.com/999sol/D2T_CA_bot_Node) |
+| 🐍 Discord Python Bot | [Discord Bot Initialization with Python](https://github.com/999sol/Discord-Bot-init-Python) |
 
 # SolanaTrading, DeFi, TradingBot, CryptoAutomation, SolanaDEX, PumpFun, Raydium, SPLTokens, BlockchainDevelopment, CryptoTrading
 
 ## 🎉 Latest Release: v1.3 (Feb 27, 2025)
 ## 💬 Let's Connect!
 
-- [Chat on Telegram](https://t.me/plzbugmenot)
-- [Drop me a mail](mailto:pleasebugmenot.dev@gmail.com)
+- [Chat on Telegram](https://t.me/999sol)
 - 🎁 Tip jar: `54YAAqshj8BD5WJCsfy9vSCpgK8pC9NqW2cuKPrbUZqp`
 
 Happy sniping! 🎯✨
