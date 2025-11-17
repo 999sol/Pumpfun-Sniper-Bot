@@ -25,8 +25,8 @@ The bot can monitor market conditions in real-time, such as pool burn, mint reno
 
 ## 🚀 Quick Start
 
-1. git clone `https://github.com/999sol/Pumpfun_Sniper_Bot.git`
-2. `cd Pumpfun_Sniper_Bot`
+1. git clone `https://github.com/999sol/Pumpfun-Sniper-Bot.git`
+2. `cd Pumpfun-Sniper-Bot`
 3. Install the dependencies: `npm i`
 4. Fill in `.env` (if you have no RPC, Quicknode/Helius is pretty good & free)
 5. Build the application: `npm start`
@@ -45,19 +45,19 @@ The bot can monitor market conditions in real-time, such as pool burn, mint reno
 
 | Solana DeFi Tools | GitHub Repository |
 |----------|--------------|
-| 🚀 Pump.fun Trading Bot | [Solana Pumpfun Sniper Bot](https://github.com/999sol/Pumpfun_Sniper_Bot) |
-| 📊 DEX Trading Platform | [Solana Pumpfun Sniper Platform](https://github.com/999sol/Solana_Pumpfun_Website_Portfolio) |
-| 💹 Raydium Trading Bot | [Solana Raydium Sniper Bot](https://github.com/999sol/Solana_Raydium_Sniper_Bot) |
-| 📈 Volume Analysis Tool | [Solana Raydium Volume Bot](https://github.com/999sol/Solana_Raydium_Volume_Bot) |
-| 💸 Token Transfer Tool | [Solana SPL token Transfer](https://github.com/999sol/Solana_Spl_Token_Transfer) |
-| 📝 Smart Contract | [Solana Presale Smart Contract](https://github.com/999sol/Solana_Presale_Smart_Contract) |
-| 👛 Wallet Management | [Solana Wallet Manager](https://github.com/999sol/Solana_Wallet_Manager_Script) |
-| 🤖 Telegram Trading Bot | [Solana Trading Telegram Bot](https://github.com/999sol/Solana_Trading_TG_Bot) |
-| 👀 Wallet Tracker Bot | [Solana Wallet Track Telegram Bot](https://github.com/999sol/Solana_Wallet_Track_TG_Bot) |
+| 🚀 Pump.fun Trading Bot | [Solana Pumpfun Sniper Bot](https://github.com/999sol/Pumpfun-Sniper-Bot) |
+| 📊 DEX Trading Platform | [Solana Pumpfun Sniper Platform](https://github.com/999sol/Solana-Pumpfun-Website-Portfolio) |
+| 💹 Raydium Trading Bot | [Solana Raydium Sniper Bot](https://github.com/999sol/Solana-Raydium-Sniper-Bot) |
+| 📈 Volume Analysis Tool | [Solana Raydium Volume Bot](https://github.com/999sol/Solana-Raydium-Volume-Bot) |
+| 💸 Token Transfer Tool | [Solana SPL token Transfer](https://github.com/999sol/Solana-Spl-Token-Transfer) |
+| 📝 Smart Contract | [Solana Presale Smart Contract](https://github.com/999sol/Solana-Presale-Smart-Contract) |
+| 👛 Wallet Management | [Solana Wallet Manager](https://github.com/999sol/Solana-Wallet-Manager-Script) |
+| 🤖 Telegram Trading Bot | [Solana Trading Telegram Bot](https://github.com/999sol/Solana-Trading-TG-Bot) |
+| 👀 Wallet Tracker Bot | [Solana Wallet Track Telegram Bot](https://github.com/999sol/Solana-Wallet-Track-TG-Bot) |
 | 📱 Telegram Bot Starter | [Telegram Bot Initialization with Node.js](https://github.com/999sol/TG-bot-init) |
 | ⏰ Alert System Bot | [Telegram Alarm Bot](https://github.com/999sol/TG-signal-bot) |
 | 💰 Earn App | [Tap to Earn Telegram Mini app](https://github.com/999sol/Erne-Legacy-TG-App-Frontend) |
-| 🔄 Cross-Platform Bot | [Discord to Telegram Message Forward Bot](https://github.com/999sol/D2T_CA_bot_Node) |
+| 🔄 Cross-Platform Bot | [Discord to Telegram Message Forward Bot](https://github.com/999sol/D2T-CA-bot-Node) |
 | 🐍 Discord Python Bot | [Discord Bot Initialization with Python](https://github.com/999sol/Discord-Bot-init-Python) |
 
 # SolanaTrading, DeFi, TradingBot, CryptoAutomation, SolanaDEX, PumpFun, Raydium, SPLTokens, BlockchainDevelopment, CryptoTrading
