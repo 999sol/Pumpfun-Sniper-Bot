@@ -65,7 +65,7 @@ The bot can monitor market conditions in real-time, such as pool burn, mint reno
 ## 🎉 Latest Release: v1.3 (Feb 27, 2025)
 ## 💬 Let's Connect!
 
-- [Chat on Telegram](https://t.me/999sol)
+- [Chat on Telegram](https://t.me/wsol12)
 - 🎁 Tip jar: `54YAAqshj8BD5WJCsfy9vSCpgK8pC9NqW2cuKPrbUZqp`
 
 Happy sniping! 🎯✨
