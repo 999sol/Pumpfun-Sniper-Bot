@@ -15,7 +15,7 @@
     "@solana/spl-token-metadata": "^0.1.6",
     "@solana/web3.js": "^1.98.0",
     "@types/bn.js": "^5.1.6",
-    "bcrypt": "^5.1.0",
+    "bcrypt": "^6.0.0",
     "bn.js": "^5.2.1",
     "bs58": "^6.0.0",
     "chalk": "^4.1.2",
